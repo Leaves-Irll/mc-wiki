@@ -1,9 +1,15 @@
 import { defineConfig } from 'vitepress'
+import mermaid from 'vitepress-plugin-mermaid'
+import tabs from 'vitepress-plugin-tabs'
 
 export default defineConfig({
   title: "你的整合包名称 Wiki",
   description: "MC整合包教程、模组说明、任务攻略",
   base: '/',
+  plugins: [
+    mermaid(),
+    tabs()
+  ],
   themeConfig: {
     logo: '/logo.png', // 把logo.png丢进docs/public
     nav: [
@@ -32,7 +38,7 @@ export default defineConfig({
       ]
     },
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/你的用户名/仓库名' }
+      { icon: 'github', link: 'https://github.com/Leaves-Irll/mc-wiki' }
     ]
   }
 })
