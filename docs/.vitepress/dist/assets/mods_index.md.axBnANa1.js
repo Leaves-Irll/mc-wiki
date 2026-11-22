@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as a}from"./chunks/framework.MyDJm6cd.js";const _=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"mods/index.md","filePath":"mods/index.md"}'),o={name:"mods/index.md"};function n(s,r,d,c,i,m){return t(),a("div")}const f=e(o,[["render",n]]);export{_ as __pageData,f as default};
