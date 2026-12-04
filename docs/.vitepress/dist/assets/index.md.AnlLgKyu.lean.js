@@ -1,1 +1,0 @@
-import{_ as e,o as i,c as t,a0 as l}from"./chunks/framework.MyDJm6cd.js";const u=JSON.parse('{"title":"欢迎来到 XX整合包 Wiki","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),r={name:"index.md"};function o(n,a,d,s,h,c){return i(),t("div",null,[...a[0]||(a[0]=[l("",6)])])}const f=e(r,[["render",o]]);export{u as __pageData,f as default};
